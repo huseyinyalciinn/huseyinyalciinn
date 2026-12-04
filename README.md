@@ -9,18 +9,18 @@
 
 ---
 
-### 🚀 Öne Çıkan Açık Kaynak Proje: [⚡ PulseWin11 v2.0 (KIZILELMA Otonom Sürüm)](https://github.com/huseyinyalciinn/pulsewin11)
+### 🚀 Öne Çıkan Açık Kaynak Proje: [PulseWin11](https://github.com/huseyinyalciinn/pulsewin11)
 
-> **Windows 11 & 10 için 7/24 Otonom Otopilot, 0–100 Kendi Kendine Sistem Sağlık Denetimi (`Self-Audit`), Programlanabilir `Eğer -> O Zaman` Kuralları ve C-State Termal Korumalı Hızlandırma & Güvenlik Merkezi (`240 KB Tek .exe`)**
+> **Windows 10 ve 11 için açık kaynak sistem bakım aracı: sağlık raporu, güç profilleri, gizlilik ayarları, disk temizliği ve isteğe bağlı otomasyon kuralları. Tek `.exe`, kurulum yok, telemetri yok.**
 
-* 📥 **Direkt İndir (`Tek Exe`):** **[PulseWin11.exe (v2.0.0 Latest Release)](https://github.com/huseyinyalciinn/pulsewin11/releases/download/v2.0.0/PulseWin11.exe)**
-* 🛡️ **Öne Çıkan Mühendislik Özellikleri:**
-  * **0–100 Sistem Sağlık Skoru & Tek Tık Auto-Heal:** Bellek, Termal/C-State, Disk, Dijital İmza Güvenliği ve Telemetri eksenlerinde otonom denetim ve HTML raporlama.
-  * **Programlanabilir Otopilot (`If -> Then`) & CLI:** RAM eşiği, pil/fiş geçişi, oyun/ağır uygulama açılışı ve periyodik öz-denetim kuralları.
-  * **C-State Laptop Termal Koruması & Ön Plan Korumalı RAM:** Boşta `%100` CPU fan tuzağını önleyen `%5 C-State` uyku mimarisi ve aktif pencere/ses motorunu (`dwm`/`audiodg`) koruyan takılmasız bellek temizliği.
-  * **%100 JSON Snapshot Geri Alma & Canlı Ping Testli DNS:** Her Kayıt Defteri/Servis değişikliği öncesi yerel JSON yedeği ve milisaniye bazlı en hızlı DNS testi.
+* 📥 **İndir:** **[PulseWin11.exe (son kararlı sürüm)](https://github.com/huseyinyalciinn/pulsewin11/releases/latest/download/PulseWin11.exe)** · [Tüm sürümler](https://github.com/huseyinyalciinn/pulsewin11/releases)
+* 🛡️ **Öne çıkanlar:**
+  * **Sistem sağlık raporu:** Bellek, güç, disk, güvenlik ve ayar durumunu tarar; 0–100 arası bir puan ve bulgu listesi verir, HTML olarak dışa aktarır.
+  * **Kural tabanlı otopilot ve komut satırı:** `Eğer -> O Zaman` kurallarıyla bakım işlemlerini otomatikleştirir; aynı işlemler komut satırından da çalıştırılabilir.
+  * **Yedekli ayar değişiklikleri:** Kayıt defteri ve servis değişikliklerinden önce özgün değer yerel bir JSON dosyasına kaydedilir ve geri alınabilir.
+  * **Şeffaf ve bağımlılıksız:** Kaynak kodun tamamı açıktır, üçüncü taraf kütüphane kullanılmaz ve sürümler GitHub Actions üzerinde kaynaktan derlenir.
 
-![PulseWin11 v2.0 KIZILELMA Ekran Görüntüsü](https://raw.githubusercontent.com/huseyinyalciinn/pulsewin11/main/screenshots/01_self_audit_dashboard.png)
+![PulseWin11 ana ekranı](https://raw.githubusercontent.com/huseyinyalciinn/pulsewin11/main/screenshots/01_self_audit_dashboard.png)
 
 ---
 
