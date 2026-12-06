@@ -13,7 +13,7 @@
 
 > **Windows 10 ve 11 için açık kaynak sistem bakım aracı: sağlık raporu, güç profilleri, gizlilik ayarları, disk temizliği ve isteğe bağlı otomasyon kuralları. Tek `.exe`, kurulum yok, telemetri yok.**
 
-* 📥 **İndir:** **[PulseWin11.exe (son kararlı sürüm)](https://github.com/huseyinyalciinn/pulsewin11/releases/latest/download/PulseWin11.exe)** · [Tüm sürümler](https://github.com/huseyinyalciinn/pulsewin11/releases)
+* 📥 **İndir:** **[PulseWin11.exe (son kararlı sürüm)](https://github.com/huseyinyalciinn/pulsewin11/releases/latest/download/PulseWin11.exe)** · [Tüm sürümler](https://github.com/huseyinyalciinn/pulsewin11/releases) · [Resmi Web Sitesi](https://huseyinyalciinn.github.io/pulsewin11/)
 * 🛡️ **Öne çıkanlar:**
   * **Sistem sağlık raporu:** Bellek, güç, disk, güvenlik ve ayar durumunu tarar; 0–100 arası bir puan ve bulgu listesi verir, HTML olarak dışa aktarır.
   * **Kural tabanlı otopilot ve komut satırı:** `Eğer -> O Zaman` kurallarıyla bakım işlemlerini otomatikleştirir; aynı işlemler komut satırından da çalıştırılabilir.
