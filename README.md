@@ -1,13 +1,54 @@
-# Merhaba, Ben Hüseyin Yalçın 👋
+<div align="center">
+
+**🌐 Language / Dil:**
+[**🇹🇷 Türkçe**](#-merhaba-ben-hüseyin-yalçın) ·
+[**🇬🇧 English**](#-hi-im-hüseyin-yalçın) ·
+[**🇩🇪 Deutsch**](docs/PROFILE.de.md) ·
+[**🇪🇸 Español**](docs/PROFILE.es.md) ·
+[**🇫🇷 Français**](docs/PROFILE.fr.md) ·
+[**🇸🇦 العربية**](docs/PROFILE.ar.md) ·
+[**🇨🇳 中文**](docs/PROFILE.zh.md)
+
+</div>
+
+---
+
+# 🇬🇧 Hi, I'm Hüseyin Yalçın 👋
+
+**Lecturer & PhD Researcher (Marmara University · Bingöl University)**  
+*Developer of Open-Source Software, Windows System Automation, AI Workflows, Digital Archives & Multilingual Voice Technologies*
+
+[![X (Twitter)](https://img.shields.io/badge/X-%40Huseyinyallcin-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Huseyinyallcin)
+[![Website](https://img.shields.io/badge/Web-yalcinailesi.org.tr-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white)](https://yalcinailesi.org.tr)
+[![Email](https://img.shields.io/badge/Email-huseyinyalciinn%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:huseyinyalciinn@gmail.com)
+
+---
+
+### 🚀 Featured Open-Source Project: [PulseWin11](https://github.com/huseyinyalciinn/pulsewin11)
+
+> **Open-source system maintenance tool for Windows 10 & 11: health audit report, power profiles, privacy settings, disk cleanup, and optional automation rules. Single `.exe`, no installer, zero telemetry.**
+
+* 📥 **Download:** **[PulseWin11.exe (latest stable release)](https://github.com/huseyinyalciinn/pulsewin11/releases/latest/download/PulseWin11.exe)** · [All Releases](https://github.com/huseyinyalciinn/pulsewin11/releases) · [Official Website](https://huseyinyalciinn.github.io/pulsewin11/)
+* 🛡️ **Highlights:**
+  * **System health report:** Scans memory, power, disk, security, and system configuration; produces a 0–100 score, actionable findings, and an exportable HTML report.
+  * **Rule-based autopilot & CLI:** Automates maintenance via `If -> Then` rules; every action is also scriptable from the command line.
+  * **Reversible changes with local backups:** Saves original values to a local JSON snapshot before any registry or service change so you can roll back cleanly.
+  * **Transparent & zero-dependency:** 100% open source, no third-party libraries, built directly from source via GitHub Actions.
+
+![PulseWin11 main dashboard](https://raw.githubusercontent.com/huseyinyalciinn/pulsewin11/main/screenshots/01_self_audit_dashboard.png)
+
+### 🛠️ Focus Areas
+
+- ⚡ **Windows Systems & Desktop Utilities:** `C#`, `.NET / WPF`, `Win32 & NT Native API (P/Invoke)`, `PowerShell`, and zero-dependency portable single-`.exe` tools.
+- 🤖 **AI-Assisted Engineering & Automation:** Autonomous research/decision workflows, multilingual (Turkish & Arabic) AI voice synthesis, and developer productivity tools.
+- 🏛️ **Academic Research & Digital Heritage:** Islamic Law PhD research, consumer law informatics, and Ottoman/Republican archive genealogy platform ([yalcinailesi.org.tr](https://yalcinailesi.org.tr)).
+
+---
+
+# 🇹🇷 Merhaba, Ben Hüseyin Yalçın 👋
 
 **Öğr. Gör. & Doktora Araştırmacısı (Marmara Üniversitesi · Bingöl Üniversitesi)**  
 *Yapay Zeka Destekli Açık Kaynak Yazılım, Sistem Otomasyonu, Dijital Arşiv & Çok Dilli Ses Teknolojileri Geliştiricisi*
-
-[![X (Twitter)](https://img.shields.io/badge/X-%40Huseyinyallcin-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/Huseyinyallcin)
-[![Web Sitesi](https://img.shields.io/badge/Web-yalcinailesi.org.tr-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white)](https://yalcinailesi.org.tr)
-[![E-Posta](https://img.shields.io/badge/E--Posta-huseyinyalciinn%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:huseyinyalciinn@gmail.com)
-
----
 
 ### 🚀 Öne Çıkan Açık Kaynak Proje: [PulseWin11](https://github.com/huseyinyalciinn/pulsewin11)
 
@@ -20,10 +61,6 @@
   * **Yedekli ayar değişiklikleri:** Kayıt defteri ve servis değişikliklerinden önce özgün değer yerel bir JSON dosyasına kaydedilir ve geri alınabilir.
   * **Şeffaf ve bağımlılıksız:** Kaynak kodun tamamı açıktır, üçüncü taraf kütüphane kullanılmaz ve sürümler GitHub Actions üzerinde kaynaktan derlenir.
 
-![PulseWin11 ana ekranı](https://raw.githubusercontent.com/huseyinyalciinn/pulsewin11/main/screenshots/01_self_audit_dashboard.png)
-
----
-
 ### 🛠️ Odak Alanları & Çalışmalar
 
 - ⚡ **Windows Sistem Mimarisi & Masaüstü Araçları:** `C#`, `.NET / WPF`, `Win32 & NT Native API (P/Invoke)`, `PowerShell` ve sıfır bağımlılıklı taşınabilir (`Tek .exe`) sistem yazılımları.
@@ -32,8 +69,8 @@
 
 ---
 
-### 📫 İletişim
+### 📫 Contact / İletişim
 
 * **X (Twitter):** [@Huseyinyallcin](https://x.com/Huseyinyallcin)
-* **E-posta:** [huseyinyalciinn@gmail.com](mailto:huseyinyalciinn@gmail.com)
+* **Email / E-posta:** [huseyinyalciinn@gmail.com](mailto:huseyinyalciinn@gmail.com)
 * **Web:** [https://yalcinailesi.org.tr](https://yalcinailesi.org.tr)
