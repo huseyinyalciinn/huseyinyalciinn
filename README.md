@@ -7,7 +7,8 @@
 [**🇪🇸 Español**](docs/PROFILE.es.md) ·
 [**🇫🇷 Français**](docs/PROFILE.fr.md) ·
 [**🇸🇦 العربية**](docs/PROFILE.ar.md) ·
-[**🇨🇳 中文**](docs/PROFILE.zh.md)
+[**🇨🇳 中文**](docs/PROFILE.zh.md) ·
+[**🇯🇵 日本語**](docs/PROFILE.ja.md)
 
 </div>
 
@@ -24,9 +25,10 @@
 
 ---
 
-### 🚀 Featured Open-Source Project: [PulseWin11](https://github.com/huseyinyalciinn/pulsewin11)
+### 🚀 Featured Open-Source Projects
 
-> **Open-source system maintenance tool for Windows 10 & 11: health audit report, power profiles, privacy settings, disk cleanup, and optional automation rules. Single `.exe`, no installer, zero telemetry.**
+#### 1. [⚡ PulseWin11](https://github.com/huseyinyalciinn/pulsewin11) (`v2.4.0`)
+> **Open-source system maintenance tool for Windows 10 & 11: health audit report, power profiles, privacy settings, disk cleanup, and optional automation rules. Single ~305 KB `.exe`, no installer, zero telemetry.**
 
 * 📥 **Download:** **[PulseWin11.exe (latest stable release)](https://github.com/huseyinyalciinn/pulsewin11/releases/latest/download/PulseWin11.exe)** · [All Releases](https://github.com/huseyinyalciinn/pulsewin11/releases) · [Official Website](https://huseyinyalciinn.github.io/pulsewin11/)
 * 🛡️ **Highlights:**
@@ -36,6 +38,12 @@
   * **Transparent & zero-dependency:** 100% open source, no third-party libraries, built directly from source via GitHub Actions.
 
 ![PulseWin11 main dashboard](https://raw.githubusercontent.com/huseyinyalciinn/pulsewin11/main/screenshots/01_self_audit_dashboard.png)
+
+#### 2. [📽️ Projector Living Wall Studio](https://github.com/huseyinyalciinn/projector-living-wall-studio) (`v1.0.0`)
+> **Turn any smart projector into a 100-inch living wall installation and multiplayer party stage — controlled instantly from phones via QR code, with zero app installs and zero cloud.**
+
+* 🌐 **Showcase & Repo:** **[Live Website](https://huseyinyalciinn.github.io/projector-living-wall-studio/)** · [GitHub Repository](https://github.com/huseyinyalciinn/projector-living-wall-studio) · [v1.0.0 Release](https://github.com/huseyinyalciinn/projector-living-wall-studio/releases/tag/v1.0.0)
+* 🎮 **5 Interactive Modes:** Live city weather portal (`#000000` true-black wall framing), 5 atmospheric fake windows, 60 FPS WebGL/Canvas music visualizer, QR collaborative neon drawing & Pictionary, and gyroscope/touch phone light-gun arena.
 
 ### 🛠️ Focus Areas
 
@@ -50,9 +58,10 @@
 **Öğr. Gör. & Doktora Araştırmacısı (Marmara Üniversitesi · Bingöl Üniversitesi)**  
 *Yapay Zeka Destekli Açık Kaynak Yazılım, Sistem Otomasyonu, Dijital Arşiv & Çok Dilli Ses Teknolojileri Geliştiricisi*
 
-### 🚀 Öne Çıkan Açık Kaynak Proje: [PulseWin11](https://github.com/huseyinyalciinn/pulsewin11)
+### 🚀 Öne Çıkan Açık Kaynak Projeler
 
-> **Windows 10 ve 11 için açık kaynak sistem bakım aracı: sağlık raporu, güç profilleri, gizlilik ayarları, disk temizliği ve isteğe bağlı otomasyon kuralları. Tek `.exe`, kurulum yok, telemetri yok.**
+#### 1. [⚡ PulseWin11](https://github.com/huseyinyalciinn/pulsewin11) (`v2.4.0`)
+> **Windows 10 ve 11 için açık kaynak sistem bakım aracı: sağlık raporu, güç profilleri, gizlilik ayarları, disk temizliği ve isteğe bağlı otomasyon kuralları. Tek ~305 KB `.exe`, kurulum yok, telemetri yok.**
 
 * 📥 **İndir:** **[PulseWin11.exe (son kararlı sürüm)](https://github.com/huseyinyalciinn/pulsewin11/releases/latest/download/PulseWin11.exe)** · [Tüm sürümler](https://github.com/huseyinyalciinn/pulsewin11/releases) · [Resmi Web Sitesi](https://huseyinyalciinn.github.io/pulsewin11/)
 * 🛡️ **Öne çıkanlar:**
@@ -60,6 +69,12 @@
   * **Kural tabanlı otopilot ve komut satırı:** `Eğer -> O Zaman` kurallarıyla bakım işlemlerini otomatikleştirir; aynı işlemler komut satırından da çalıştırılabilir.
   * **Yedekli ayar değişiklikleri:** Kayıt defteri ve servis değişikliklerinden önce özgün değer yerel bir JSON dosyasına kaydedilir ve geri alınabilir.
   * **Şeffaf ve bağımlılıksız:** Kaynak kodun tamamı açıktır, üçüncü taraf kütüphane kullanılmaz ve sürümler GitHub Actions üzerinde kaynaktan derlenir.
+
+#### 2. [📽️ Projector Living Wall Studio](https://github.com/huseyinyalciinn/projector-living-wall-studio) (`v1.0.0`)
+> **Herhangi bir akıllı projektörü 100 inçlik yaşayan bir duvar enstalasyonuna ve çok oyunculu parti sahnesine dönüştürün — uygulama kurmadan, bulut olmadan, yalnızca telefonla QR kod okutarak.**
+
+* 🌐 **Vitrin & Repo:** **[Resmi Web Sitesi](https://huseyinyalciinn.github.io/projector-living-wall-studio/)** · [GitHub Deposu](https://github.com/huseyinyalciinn/projector-living-wall-studio) · [v1.0.0 Sürümü](https://github.com/huseyinyalciinn/projector-living-wall-studio/releases/tag/v1.0.0)
+* 🎮 **5 İnteraktif Mod:** Canlı şehir hava durumu duvar portalı (`#000000` gerçek siyah çerçeve), 5 sahte pencere, 60 FPS müzik görselleştirici, QR ortak duvar çizimi & Çiz-Bil ve telefon ışık tabancası arenası.
 
 ### 🛠️ Odak Alanları & Çalışmalar
 
