@@ -1,3 +1,5 @@
+![Winter 2026 Banner](../assets/winter-github-banner.svg)
+
 <div align="center">
 
 **🌐 语言：** [**🇹🇷 Türkçe**](../README.md#-merhaba-ben-hüseyin-yalçın) · [**🇬🇧 English**](../README.md#-hi-im-hüseyin-yalçın) · [**🇩🇪 Deutsch**](PROFILE.de.md) · [**🇪🇸 Español**](PROFILE.es.md) · [**🇫🇷 Français**](PROFILE.fr.md) · [**🇸🇦 العربية**](PROFILE.ar.md) · **🇨🇳 中文** · [**🇯🇵 日本語**](PROFILE.ja.md)

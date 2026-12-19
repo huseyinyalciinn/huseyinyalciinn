@@ -1,3 +1,5 @@
+![Winter 2026 Banner](./assets/winter-github-banner.svg)
+
 <div align="center">
 
 **🌐 Language / Dil:**
